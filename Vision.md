@@ -22,9 +22,9 @@
 > * sw: 2025.0 (1/18/2025)
 > * at hs storage
 
-# LL3-?
-> * sw: 2025.0 (1/29/2025)
-> * at cerc storage
+# LL3-4
+> * sw: 2025.1 (3/6/2025)
+> * location: 9998 (limelight-front) 10.99.98.11:5801
 
 
 # LL3g-1
